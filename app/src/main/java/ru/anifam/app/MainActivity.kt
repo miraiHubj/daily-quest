@@ -116,7 +116,7 @@ class MainActivity : AppCompatActivity() {
         swipeRefresh.setProgressBackgroundColorSchemeColor(Color.parseColor("#181426"))
         swipeRefresh.setOnRefreshListener {
             if (isOnline()) {
-                webView.settings.cacheMode = WebSettings.LOAD_CACHE_ELSE_NETWORK
+                webView.settings.cacheMode = WebSettings.LOAD_DEFAULT
                 webView.reload()
             } else {
                 swipeRefresh.isRefreshing = false
@@ -140,7 +140,7 @@ class MainActivity : AppCompatActivity() {
             javaScriptEnabled = true
             domStorageEnabled = true
             databaseEnabled = true
-            cacheMode = WebSettings.LOAD_CACHE_ELSE_NETWORK
+            cacheMode = WebSettings.LOAD_DEFAULT
             loadWithOverviewMode = true
             useWideViewPort = true
             setSupportZoom(false)
