@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Anifam" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/anifam_purple</item>
+        <item name="colorPrimaryVariant">@color/anifam_purple</item>
+        <item name="colorSecondary">@color/anifam_purple_light</item>
+        <item name="android:windowBackground">@color/anifam_bg</item>
+        <item name="android:statusBarColor">@color/anifam_bg</item>
+        <item name="android:navigationBarColor">@color/anifam_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

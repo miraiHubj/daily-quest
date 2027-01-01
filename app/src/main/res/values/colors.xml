@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="anifam_bg">#0F0D17</color>
+    <color name="anifam_surface">#181426</color>
+    <color name="anifam_purple">#861BBF</color>
+    <color name="anifam_purple_light">#A855F7</color>
+    <color name="anifam_text">#F3F0FF</color>
+    <color name="anifam_muted">#A19BB8</color>
+    <color name="ic_launcher_background">#7B1FA2</color>
+</resources>
